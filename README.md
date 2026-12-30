@@ -16,7 +16,7 @@ I find where a factory loses time, money or quality, then design the fix, on the
 <td width="50%" valign="top"><a href="https://abdalahgamal.github.io/?focus=Leadership#work"><img src="img/eco.jpg" alt="Racing on as little fuel as possible"></a><br><b>Cairo University Eco-Racing Team</b><br>Mechanical R&amp;D head. 4th place in Urban Concept (combustion) at Shell Eco-marathon Qatar 2026, at 95.48 km/l.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://abdalahgamal.github.io/?focus=Production%20planning#work"><img src="img/stand.jpg" alt="A factory for a cooling laptop stand"></a><br><b>Production systems design</b><br>Led 5 people designing the product and a plant for 150,000 units a year inside a 400 m² building.</td>
+<td width="50%" valign="top"><a href="https://abdalahgamal.github.io/?focus=Production%20planning#work"><img src="img/stand.jpg" alt="A factory for a cooling laptop stand"></a><br><b>Production systems design</b><br>Team leader of 5. We designed the product and a plant for 150,000 units a year inside a 400 m² building.</td>
 <td width="50%" valign="top"><a href="https://abdalahgamal.github.io/?focus=Supply%20chain#work"><img src="img/png.jpg" alt="A 12-month supply plan for a product switch"></a><br><b>P&amp;G case study</b><br>An optimisation model with a 99.9% expected fill rate, tested on 4,000 demand scenarios.</td>
 </tr>
 <tr>
