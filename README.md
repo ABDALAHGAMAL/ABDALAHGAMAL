@@ -12,10 +12,7 @@ I find where a factory loses time, money or quality, then design the fix, on the
 
 <table>
 <tr>
-<td colspan="2" valign="top"><a href="https://abdalahgamal.github.io/?focus=Mechanical%20design#work"><img src="img/racks.jpg" alt="Three mobile racks: a wheel tower, a workbench with a wheel rack and a shelf unit" width="100%"></a><br><b>5S racks, MOHM Office Furniture</b><br>Designed and manufactured three mobile storage units: a wheel tower, a workbench with a wheel rack and a shelf unit.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://abdalahgamal.github.io/?focus=Continuous%20improvement#work"><img src="img/mohm.jpg" alt="Improving four furniture factories at once"></a><br><b>MOHM Office Furniture</b><br>Led 10 people through 150+ process analyses, PFMEAs and new quality gates, and presented the results to the CEO.</td>
+<td width="50%" valign="top"><a href="https://abdalahgamal.github.io/?focus=Continuous%20improvement#work"><img src="img/mohm.jpg" alt="Improving four furniture factories at once"></a><br><b>MOHM Office Furniture</b><br>Led 10 people through 150+ process analyses, PFMEAs and new quality gates, and presented the results to the CEO. Then designed and manufactured three 5S racks.</td>
 <td width="50%" valign="top"><a href="https://abdalahgamal.github.io/?focus=Leadership#work"><img src="img/eco.jpg" alt="Racing on as little fuel as possible"></a><br><b>Cairo University Eco-Racing Team</b><br>Mechanical R&amp;D head. 4th place in Urban Concept (combustion) at Shell Eco-marathon Qatar 2026, at 95.48 km/l.</td>
 </tr>
 <tr>
