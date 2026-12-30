@@ -2,7 +2,7 @@
 
 I find where a factory loses time, money or quality, then design the fix, on the shop floor and in CAD. I study Mechanical Design and Production Engineering at Cairo University (class of 2027), and I'm **open to full-time roles and internships from February 2027**.
 
-**[Website](https://abdalahgamal.github.io)** · **[Portfolio PDF](https://abdalahgamal.github.io/pdf/Abdullah_Elgebaly_Portfolio.pdf)** · **[CV](https://abdalahgamal.github.io/pdf/Abdullah_Elgebaly_CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/abdullah-gamal-elgebaly-924b22218)** · **[Email](mailto:abdalah.gamal.elgebaly@gmail.com)**
+**[Website](https://abdalahgamal.github.io)** · **[Portfolio PDF](https://abdalahgamal.github.io/pdf/Abdullah_Elgebaly_Portfolio.pdf)** · **[CV](https://abdalahgamal.github.io/pdf/Abdullah_Elgebaly_CV.pdf)** · <a href="https://www.linkedin.com/in/abdullah-gamal-elgebaly-924b22218"><img src="img/linkedin.svg" alt="" width="18" height="18" align="center"></a> **[LinkedIn](https://www.linkedin.com/in/abdullah-gamal-elgebaly-924b22218)** · **[Email](mailto:abdalah.gamal.elgebaly@gmail.com)**
 
 ## Where I have worked and trained
 
