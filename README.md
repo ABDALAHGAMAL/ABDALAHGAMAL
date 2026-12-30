@@ -4,9 +4,9 @@ I find where a factory loses time, money or quality, then design the fix, on the
 
 **[Website](https://abdalahgamal.github.io)** · **[Portfolio PDF](https://abdalahgamal.github.io/pdf/Abdullah_Elgebaly_Portfolio.pdf)** · **[CV](https://abdalahgamal.github.io/pdf/Abdullah_Elgebaly_CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/abdullah-gamal-elgebaly-924b22218)** · **[Email](mailto:abdalah.gamal.elgebaly@gmail.com)**
 
-## Where I have worked, trained and studied
+## Where I have worked and trained
 
-<a href="https://abdalahgamal.github.io/#experience"><img src="img/logos.png" alt="MOHM Office Furniture, Cairo University Eco-Racing Team, P&G, Breadfast, Enppi, Komatsu, Suez Oil Processing Company, Union Powder Coatings, Renault, Cairo University" width="100%"></a>
+<a href="https://abdalahgamal.github.io/#experience"><img src="img/logos.png" alt="MOHM Office Furniture, Cairo University Eco-Racing Team, P&G, Breadfast, Enppi, Komatsu, Suez Oil Processing Company, Union Powder Coatings, Renault" width="100%"></a>
 
 ## Selected work
 
@@ -24,6 +24,10 @@ I find where a factory loses time, money or quality, then design the fix, on the
 <td width="50%" valign="top"><a href="https://abdalahgamal.github.io/?focus=Production%20planning#work"><img src="img/line.jpg" alt="Simulating a battery production line"></a><br><b>Engineering Mathematics Research Forum</b><br>Led 10 people. AnyLogic model and optimisation, 3rd place.</td>
 </tr>
 </table>
+
+## Education
+
+<table><tr><td><img src="img/cairo.png" alt="Emblem of the Faculty of Engineering, Cairo University" width="84"></td><td><b>B.Sc. Mechanical Design and Production Engineering</b><br>Cairo University, Faculty of Engineering<br>Class of 2027</td></tr></table>
 
 ## Tools
 
