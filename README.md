@@ -4,6 +4,10 @@ I find where a factory loses time, money or quality, then design the fix, on the
 
 **[Website](https://abdalahgamal.github.io)** · **[Portfolio PDF](https://abdalahgamal.github.io/pdf/Abdullah_Elgebaly_Portfolio.pdf)** · **[CV](https://abdalahgamal.github.io/pdf/Abdullah_Elgebaly_CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/abdullah-gamal-elgebaly-924b22218)** · **[Email](mailto:abdalah.gamal.elgebaly@gmail.com)**
 
+## Where I have worked and trained
+
+<a href="https://abdalahgamal.github.io/#experience"><img src="img/logos.png" alt="MOHM Office Furniture, Cairo University Eco-Racing Team, Breadfast, Enppi, Komatsu, Suez Oil Processing Company, Union Powder Coatings, Renault" width="100%"></a>
+
 ## Selected work
 
 <table>
