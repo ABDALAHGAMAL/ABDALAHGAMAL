@@ -6,7 +6,7 @@ I find where a factory loses time, money or quality, then design the fix, on the
 
 ## Where I have worked and trained
 
-<a href="https://abdalahgamal.github.io/#experience"><img src="img/logos.png" alt="MOHM Office Furniture, Cairo University Eco-Racing Team, Breadfast, Enppi, Komatsu, Suez Oil Processing Company, Union Powder Coatings, Renault" width="100%"></a>
+<a href="https://abdalahgamal.github.io/#experience"><img src="img/logos.png" alt="MOHM Office Furniture, Cairo University Eco-Racing Team, P&G, Breadfast, Enppi, Komatsu, Suez Oil Processing Company, Union Powder Coatings, Renault, Cairo University" width="100%"></a>
 
 ## Selected work
 
